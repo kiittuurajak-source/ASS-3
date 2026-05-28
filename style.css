@@ -1,0 +1,477 @@
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html,
+        body {
+            width: 100%;
+            height: 113%;
+            background-color: rgb(242, 234, 223);
+        }
+
+        .one {
+            margin-top: 20px;
+            display: flex;
+            justify-content: space-around;
+            flex-direction: row;
+
+        }
+
+        .search {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            gap: 40px;
+            border-radius: 20px;
+            width: 340px;
+            border: 2px solid gray;
+        }
+
+        .search-1 {
+            gap: 7px;
+            display: flex;
+
+        }
+
+        .search-2 {
+            gap: 6px;
+            display: flex;
+        }
+
+        .search-2 div {
+            height: 20px;
+            width: 1px;
+            border: 1px solid black;
+        }
+
+        .one-ul ul {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            align-items: center;
+
+        }
+
+        .one-ul ul li {
+            list-style: none;
+
+        }
+
+        .two-one>div:nth-of-type(1) {
+            width: 220px;
+            height: 30px;
+            border: 1px solid green;
+            border-radius: 20px;
+            color: green;
+            padding: 5px;
+            font-size: small;
+            text-align: center;
+            background-color: rgb(218, 235, 218);
+        }
+
+        /* .two-one >div:nth-of-type(2){
+             width:160px;
+            height:45px;
+           
+            border:1px solid black;
+            border-radius:20px ;
+            display:flex;
+            justify-content:space-around;
+            align-items:center;
+            gap:20px;
+        }*/
+        /*.two-one>div:nth-of-type(3) {
+            width: 160px;
+            height: 20px;
+
+            border: 1px solid black;
+        }*/
+
+        .main-two {
+            display: flex;
+            gap: 20px;
+        }
+
+        .two-one {
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+            align-items: flex-start;
+            width: 50%;
+            margin-top: 70px;
+            gap: 20px;
+            margin-left: 30px;
+        }
+
+        .two-one p {
+            font-family: sans-serif;
+            font-weight: 300;
+            letter-spacing: 2px;
+            line-height: 25px;
+            color: rgb(95, 94, 94);
+        }
+
+        .two-two {
+
+            position: relative;
+            margin-top: 150px;
+            width: 30%;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+        }
+
+        .main-img {
+            margin-top: -100px;
+            height: 600px;
+            width: 450px;
+            margin-left: -90px;
+            position: absolute;
+            transform: rotate(-10deg);
+            z-index: 2;
+        }
+
+        .two-three {
+            width: 20%;
+        }
+
+        .two-one div:nth-of-type(3) {
+            display: flex;
+        }
+
+        #plus-minus {
+            border: 2px solid black;
+            display: flex;
+            width: 120px;
+            height: 32px;
+            gap: 10px;
+            align-items: center;
+            justify-content: center;
+            border-radius: 20px;
+        }
+
+        #plus-minus div:nth-of-type(1) {
+            height: 15px;
+            width: 1px;
+            border: 1px solid black;
+        }
+
+        #plus-minus div:nth-of-type(2) {
+            height: 15px;
+            width: 1px;
+            border: 1px solid black;
+        }
+
+        #cart {
+            margin-left: 5px;
+            width: 170px;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            gap: 10px;
+            border: 1px solid black;
+            border-radius: 20px;
+            height: 35px;
+        }
+
+        #two-four {
+            display: flex;
+            justify-content: flex-start;
+            gap: 40px;
+            align-items: center;
+            border: none;
+            width: 400px;
+        }
+
+
+        /* .two-three {
+            display: flex;
+            gap: 20px;
+            
+
+        }*/
+
+        .icons {
+            display: flex;
+            gap: 5px;
+            width: 170px;
+
+        }
+
+        .icons h3 {
+            font-size: 18px;
+            font-family: 'Bebas Neue', sans-serif;
+            letter-spacing: 0.5px;
+
+        }
+
+        .icons h4 {
+            font-size: 15px;
+            font-family: 'Poppins', sans-serif;
+            color: black;
+            font-weight: lighter;
+
+        }
+
+        .two-five {
+            margin-top: 15px;
+            display: flex;
+            gap: 5px;
+        }
+
+        .two-one h1 {
+            font-size: 100px;
+
+            font-family: 'Bebas Neue', sans-serif;
+            letter-spacing: 2px;
+
+        }
+
+        #green {
+            color: rgb(57, 122, 57);
+        }
+
+        #leaf {
+            border: 1px solid green;
+            padding: 10px;
+            border-radius: 20px;
+            color: green;
+        }
+
+        #fire {
+            border: 1px solid orange;
+            padding: 10px;
+            border-radius: 20px;
+            color: orange;
+        }
+
+        #heart {
+            border: 1px solid red;
+            padding: 10px;
+            border-radius: 20px;
+            color: red;
+        }
+
+        #circle {
+
+            margin-left: -120px;
+            height: 450px;
+            background-color: rgb(199, 225, 199);
+            width: 550px;
+            border: 1px solid none;
+            border-radius: 50%;
+            transform: rotate(150deg)
+        }
+
+        .crispy {
+            font-family: 'Pacifico', cursive;
+            font-size: 40px;
+            color: white;
+            background-color: rgb(213, 140, 3);
+            text-shadow: 2px 2px 0 black;
+            border: 2px solid black;
+            width: 250px;
+            margin-left: -40px;
+            border-radius: 20px;
+
+        }
+
+        .tasty {
+            font-family: 'Pacifico', cursive;
+            font-size: 40px;
+            color: white;
+            background-color: rgb(174, 68, 6);
+            text-shadow: 2px 2px 0 black;
+            border: 2px solid black;
+            margin-left: 40px;
+            width: 200px;
+            border-radius: 20px;
+
+        }
+
+        .twoo {
+            position: absolute;
+            left: -120px;
+            top: 80px;
+            z-index: 3;
+            transform: rotate(-10deg);
+            margin-top: 50px;
+        }
+
+        .three {
+            position: relative;
+            display: flex;
+            height: 180px;
+            width: 95%;
+            margin-left: 30px;
+            margin-top: 60px;
+            background-color: green;
+            border-radius: 20px;
+            border: 2px solid none;
+        }
+
+        .start {
+            display: flex;
+        }
+
+        .three-one {
+            height: 100%;
+            width: 20%;
+            background-color: green;
+            border-radius: 20px;
+        }
+
+
+        .three-div-info {
+
+            display: flex;
+            flex-direction: column;
+        }
+
+        .three-div2>div {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .img1 {
+            width: 120px;
+            height: 90%;
+            object-fit: contain;
+        }
+        .img2 {
+            width: 120px;
+            height: 110%;
+            object-fit: contain;
+        }
+
+        .three-div2 {
+            width: auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 40px;
+
+        }
+
+        .card {
+            background-color: white;
+            height: 85%;
+            border-radius: 10px;
+            width: 350px;
+            gap: 60px;
+        }
+
+        .three {
+            position: absolute;
+            width: 95%;
+            gap: 10px;
+        }
+
+        /*.two-three{
+            display:flex;
+            flex-direction:column;
+            gap:20px;
+            font-size:15px;
+        }*/
+        .two-three div {
+            display: flex;
+            margin-left: -20px;
+            gap: 50px;
+            margin-top: 10px;
+        }
+
+        .info {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .two-three {
+            margin: 90px;
+        }
+
+        #two-fire {
+            border: 2px solid none;
+            padding: 10px;
+            height: 50px;
+            width: 50px;
+            font-size: 30px;
+            padding-bottom: 10px;
+            text-align: center;
+            border-radius: 30px;
+            color: orange;
+            background-color: rgb(214, 189, 142);
+        }
+
+        #two-chilli {
+            color: green;
+            background-color: rgb(144, 200, 144);
+            border: 2px solid none;
+            padding: 10px;
+            width: 50px;
+
+            font-size: 30px;
+
+            height: 50px;
+            padding-bottom: 10px;
+            text-align: center;
+            border-radius: 30px;
+        }
+
+        #two-meet {
+            width: 50px;
+
+            font-size: 30px;
+
+            color: red;
+            background-color: rgb(204, 154, 154);
+            border: 2px solid none;
+            padding: 10px;
+            height: 50px;
+            padding-bottom: 10px;
+            text-align: center;
+            border-radius: 30px;
+        }
+
+        .info h1 {
+            font-size: 25px;
+            padding: -12px;
+            margin-top: 10px;
+            margin-bottom: -25px;
+        }
+
+        .info p {
+            margin-top: -15px;
+        }
+        .three-one{
+            color:white;
+            text-align:center;
+            padding:20px;
+        }
+        .three-one i{
+            height:30px;
+            width:30px;
+            border:1px solid white;
+            border-radius:20px;
+            padding:6px;
+            background-color:antiquewhite;
+            color:rgb(75, 73, 73);
+        }
+        .three-div-info{
+            padding:5px;
+            line-height:30px;
+        }
+        .start{
+            color:orange;
+        }
+        .order{
+            border:1px solid none;
+            border-radius:10px;
+            padding:0px 10px;
+            background-color: rgb(219, 78, 78);
+            color:white;
+        }
